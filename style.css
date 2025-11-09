@@ -1,0 +1,80 @@
+body {
+  background-color: #ffe6f3;
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  color: #d14f8f;
+}
+
+.judul {
+  margin-top: 25px;
+  font-size: 42px;
+  color: #ff62b5;
+  font-weight: 700;
+}
+
+.tagline {
+  margin-bottom: 35px;
+  font-style: italic;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  width: 200px;
+  border-radius: 18px;
+  box-shadow: 0px 3px 12px rgba(255, 120, 175, 0.3);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.btn-add {
+  margin-top: 10px;
+  padding: 8px;
+  border: none;
+  background: #ff7eb9;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-add:hover {
+  background: #ff5fa3;
+}
+
+.keranjang-title {
+  margin-top: 40px;
+}
+
+#cart {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+#cart li {
+  background: #ffd4eb;
+  padding: 10px;
+  margin: 6px auto;
+  width: 260px;
+  border-radius: 10px;
+}
+#cart button {
+  background: #ff3f95;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  margin-left: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
